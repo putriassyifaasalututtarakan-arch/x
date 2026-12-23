@@ -1,0 +1,6 @@
+{
+  "name": "NaskahUT — Generator Makalah & Karil UT",
+  "description": "Generator otomatis makalah, Tugas Tutorial (TT/Tuton), dan Karya Ilmiah (Karil) sesuai standar Universitas Terbuka (Peraturan Rektor UT No. 202 Tahun 2022) dan APA Edisi ke-7, dengan pencarian referensi terverifikasi, audit anti-klise AI, dan ekspor .docx.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
